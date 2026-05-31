@@ -1,0 +1,207 @@
+====================================================
+CONTENT EXTRACTED FROM: WhatsApp Image 2026-05-27 at 1.26.58 PM.jpeg
+====================================================
+
+--- LEFT COLUMN (Article / Blog Content) ---
+
+1. Direct billing support
+
+   Some insurers settle bills directly with the hospital. Others reimburse travelers later, after
+   paperwork and claims are submitted.
+
+   At private hospitals in Bangkok or Phuket, that difference shows up quickly. International
+   patients are often asked for deposits before treatment starts.
+
+
+1. Scooter and two-wheeler coverage
+
+   Scooter rentals are common across Phuket, Pai, and Koh Samui.
+   What travelers often miss is that scooter-related claims usually depend on:
+
+   • helmet use,
+   • valid license requirements,
+   • and compliance with local traffic laws.
+
+   The wording matters more than the headline coverage number.
+
+
+1. Medical evacuation inside Thailand
+
+   A general "emergency evacuation" line does not always explain what gets covered inside
+   Thailand itself. For island-heavy itineraries, travelers should check whether the plan includes:
+
+   • island-to-mainland transfers,
+   • domestic medical transport,
+   • and coordination between hospitals inside Thailand.
+
+
+1. Adventure activity coverage
+
+   Snorkeling, diving, trekking, and island tours are common parts of Thailand itineraries.
+   Some plans include these automatically. Others treat them as add-ons or exclude them entirely.
+   [rest of paragraph cut off in screenshot]
+
+
+--- RIGHT COLUMN (CTA Card / Widget) ---
+
+  Badge:     PLAN SMART, TRAVEL SAFE
+
+  Headline:  Your Next Adventure Deserves The Right Protection
+
+  Subtext:   Get trusted travel insurance with comprehensive coverage, 24×7 support,
+             and hassle-free claims.
+
+  Features:
+    🛡  Comprehensive Coverage
+    📋  24×7 expert assistance
+    💬  Cashless & easy claim process
+
+  CTA Button: [ GET QUOTE → ]
+
+====================================================
+
+
+====================================================
+CONTENT EXTRACTED FROM: ehroo CTA.pdf
+====================================================
+
+--- PAGE 1 ---
+
+UI/UX & Visual Design Assignment
+Company: Weframetech Solutions Pvt Ltd
+Role: Full-Time UI/UX & Visual Designer
+
+Assignment Deadline
+Submission Deadline: May 30, 2026 — 4:00 PM IST
+Late submissions may not be reviewed.
+
+Assignment Overview
+Your task is to redesign an existing CTA landing page experience to improve:
+  ● Visual design
+  ● User experience
+  ● Design consistency
+  ● Accessibility
+  ● Conversion optimization
+
+Current Design File
+Reference:
+https://drive.google.com/file/d/1Z4H2t2yCnxQYovipNpKPXWWztILxqGLr/view?usp=sharing
+
+You will work using Figma only.
+You are encouraged to rethink and improve the overall design direction, including:
+  ● Color palette
+  ● Typography
+  ● Layout structure
+  ● Component styling
+  ● Visual hierarchy
+  ● Interaction patterns
+
+The goal is to demonstrate your design thinking, visual design skills, UX decision-making,
+and communication process—not just visual aesthetics.
+
+
+--- PAGE 2 ---
+
+Deliverables
+
+1. Figma Design File
+   Create a Figma project containing your redesign.
+   Include:
+     ● Redesigned CTA landing page
+     ● Component system
+     ● Consistent visual language
+     ● Responsive considerations (optional but appreciated)
+
+   You may modify:
+     ● Visual theme
+     ● Typography
+     ● Layout structure
+     ● Design system elements
+     ● Visual style
+
+2. Short Loom Video (Required)
+   Record a Loom video (5–10 minutes) covering:
+     1. Brief introduction about yourself
+     2. Your design background and experience
+     3. Your design process
+     4. Key design decisions and rationale
+     5. How your redesign improves user experience and conversions
+     6. How you collaborate and communicate designs with developers
+
+   This helps us understand your thought process and communication style.
+
+3. Design Process Documentation
+   Include within Figma or as a separate page:
+     ● Design rationale
+     ● UX improvements
+
+
+--- PAGE 3 ---
+
+  ● Information architecture updates (if applicable)
+  ● Component and visual system decisions
+  ● Accessibility considerations
+
+Clearly explain how your redesign improves usability, clarity, and conversion effectiveness.
+
+Bonus Points
+The following are optional but highly valued:
+  ● Micro-interactions or animations
+  ● Custom illustrations or visual assets
+  ● AI-assisted design workflows
+  ● Design system organization
+  ● Accessibility enhancements
+  ● Strong conversion-focused UX decisions
+
+Submission Format
+Submit your work using the form below:
+https://forms.gle/pm2e8HDvCBU7RVBAA
+
+Please include:
+  ● Figma file link
+  ● Loom video link
+  ● Any supporting documentation
+
+About WeFrametech
+Weframetech Solutions Pvt Ltd is a fully remote company building modern digital products
+for startups, global businesses, and fast-growing teams.
+We focus on creating scalable user experiences while fostering a culture of ownership,
+creativity, and continuous learning.
+
+
+--- PAGE 4 ---
+
+Why Join Us
+
+🚀 Real-World Impact
+   Work on production-ready products that reach large user bases.
+
+🌍 Global Exposure
+   Collaborate with international clients and teams across multiple markets.
+
+🛠 Modern Product Ecosystem
+   Work alongside teams leveraging:
+     ● AI-powered workflows
+     ● Modern web technologies
+     ● Scalable digital product ecosystems
+     ● Contemporary design systems
+
+💬 Transparent Communication
+   Open culture with regular feedback, collaboration, and asynchronous communication.
+
+🌱 Career Growth
+   Opportunities to take ownership, expand your responsibilities, and grow your career.
+
+🌴 Fully Remote
+   Work from anywhere with flexible schedules.
+
+🤝 Collaborative Environment
+   Join a team that values creativity, problem-solving, and continuous improvement.
+
+⚖ Work-Life Balance
+   We believe in sustainable productivity and long-term growth.
+
+If you have any questions, feel free to reach out.
+We look forward to seeing your design thinking, creativity, and problem-solving approach.
+
+====================================================

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ehroo — Travel Insurance for Thailand & Southeast Asia</title>
+  <meta name="description" content="Get trusted travel insurance for Thailand. Cashless hospital billing, scooter coverage, 24/7 island assistance and more. Get a free quote in 60 seconds.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout" style="position:relative;">
+
+  <!-- ═══════════════════════════════════════════════════════
+       LEFT PANEL — scrollable white editorial content
+  ═══════════════════════════════════════════════════════ -->
+  <div class="panel-left">
+
+    <!-- Top navigation bar -->
+    <nav class="topnav">
+      <div class="brand">
+        <svg class="brand-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" fill="#e85d04" opacity="0.10"/>
+          <circle cx="16" cy="16" r="9"  fill="#e85d04" opacity="0.20"/>
+          <circle cx="16" cy="16" r="5"  fill="#e85d04"/>
+          <path d="M16 3.5 L18.2 9.5 L16 8.2 L13.8 9.5 Z" fill="#f4a261"/>
+        </svg>
+        <span class="brand-name">ehroo</span>
+      </div>
+      <a href="#" class="nav-link" id="nav-view-plans">View all plans →</a>
+    </nav>
+
+    <!-- Page hero heading -->
+    <div class="hero-text">
+      <p class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        Travel Insurance for Thailand
+      </p>
+      <h1 class="hero-title">
+        Smart protection,<br>
+        <em>built for adventurers</em>
+      </h1>
+      <p class="hero-sub">
+        Every coverage explained clearly — no fine-print surprises. Tap any topic to learn what's included, then
+        <a href="#quote-cta" class="hero-cta-link">get a free quote</a>
+        in 60 seconds.
+      </p>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────────────
+         3 FEATURE CARDS — scan in under 3 seconds
+    ───────────────────────────────────────────────────── -->
+    <div class="features-grid">
+
+      <div class="feature-card" id="feature-cashless">
+        <div class="fc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3 class="fc-title">Cashless Hospital Stays</h3>
+        <p class="fc-desc">We settle bills directly with hospitals across Bangkok, Phuket &amp; beyond — zero out-of-pocket deposit required.</p>
+      </div>
+
+      <div class="feature-card" id="feature-scooter">
+        <div class="fc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="5.5" cy="17.5" r="2.5"/>
+            <circle cx="18.5" cy="17.5" r="2.5"/>
+            <path d="M15 6H9L6 17.5M15 6l3 5h2v3a2 2 0 0 1-2 2M9 6 7.5 11H15"/>
+          </svg>
+        </div>
+        <h3 class="fc-title">Scooter &amp; Two-Wheeler Cover</h3>
+        <p class="fc-desc">Rentals fully covered in Koh Samui, Phuket &amp; Pai — helmet on, valid licence, ride with zero worry.</p>
+      </div>
+
+      <div class="feature-card" id="feature-evacuation">
+        <div class="fc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+          </svg>
+        </div>
+        <h3 class="fc-title">24/7 Island Evacuation</h3>
+        <p class="fc-desc">Island-to-mainland medical transfers, inter-hospital coordination, and domestic transport — around the clock.</p>
+      </div>
+
+    </div>
+
+    <!-- ─────────────────────────────────────────────────────
+         ACCORDION — detailed coverage breakdown
+    ───────────────────────────────────────────────────── -->
+    <div class="accordion-wrap">
+      <p class="section-label">Detailed coverage breakdown</p>
+
+      <div class="acc-item active" id="acc-direct-billing" data-link="prop-cashless">
+        <button class="acc-trigger" aria-expanded="true" aria-controls="acc-body-1">
+          <span class="acc-num" aria-hidden="true">01</span>
+          <span class="acc-text">Direct Billing — No Out-of-Pocket Stress</span>
+          <span class="acc-chevron" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 8 10 13 15 8"/></svg>
+          </span>
+        </button>
+        <div class="acc-body" id="acc-body-1" role="region" aria-labelledby="acc-direct-billing">
+          <p>
+            Rest easy knowing we settle bills directly with private hospitals, saving you from heavy upfront expenses.
+            In cities like Bangkok and Phuket, international patients are routinely asked for sizable deposits before
+            treatment starts. With Ehroo, we coordinate directly — you focus entirely on getting well.
+          </p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="acc-scooter" data-link="prop-activation">
+        <button class="acc-trigger" aria-expanded="false" aria-controls="acc-body-2">
+          <span class="acc-num" aria-hidden="true">02</span>
+          <span class="acc-text">Scooter &amp; Two-Wheeler Coverage — Ride with Confidence</span>
+          <span class="acc-chevron" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 8 10 13 15 8"/></svg>
+          </span>
+        </button>
+        <div class="acc-body" id="acc-body-2" role="region">
+          <p>
+            Exploring Phuket, Pai, or Koh Samui on two wheels is a Thai adventure classic. Coverage stays active when
+            you wear a helmet, carry a valid international driving licence, and respect local traffic laws. We make the
+            terms crystal clear — so you can ride completely worry-free.
+          </p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="acc-evacuation" data-link="prop-helpline">
+        <button class="acc-trigger" aria-expanded="false" aria-controls="acc-body-3">
+          <span class="acc-num" aria-hidden="true">03</span>
+          <span class="acc-text">Medical Evacuation — Island Hopping, Secured</span>
+          <span class="acc-chevron" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 8 10 13 15 8"/></svg>
+          </span>
+        </button>
+        <div class="acc-body" id="acc-body-3" role="region">
+          <p>
+            Standard "emergency evacuation" clauses often overlook local nuance. Ehroo explicitly covers swift
+            island-to-mainland transfers, domestic medical transport, and seamless inter-hospital coordination
+            across Thailand. You're never stranded — no matter how remote the beach.
+          </p>
+        </div>
+      </div>
+
+      <div class="acc-item" id="acc-adventure" data-link="prop-cashless">
+        <button class="acc-trigger" aria-expanded="false" aria-controls="acc-body-4">
+          <span class="acc-num" aria-hidden="true">04</span>
+          <span class="acc-text">Adventure Activity Cover — Say Yes to Every Thrill</span>
+          <span class="acc-chevron" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 8 10 13 15 8"/></svg>
+          </span>
+        </button>
+        <div class="acc-body" id="acc-body-4" role="region">
+          <p>
+            Snorkelling, deep-sea diving, jungle trekking, island speedboat tours — these are what Thailand trips are
+            made of. Many plans charge extra for these or exclude them entirely. Ehroo lays out exactly what's covered
+            upfront. Say yes to every adventure, with complete confidence.
+          </p>
+        </div>
+      </div>
+
+    </div><!-- /accordion-wrap -->
+
+    <footer class="left-footer">
+      <p>© 2026 Ehroo &nbsp;·&nbsp; Underwritten by leading global networks &nbsp;·&nbsp; WeFrameTech Design Exercise</p>
+    </footer>
+
+  </div><!-- /panel-left -->
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       RIGHT PANEL — sticky deep-ocean teal CTA sidebar
+  ═══════════════════════════════════════════════════════ -->
+  <aside class="panel-right" aria-label="Get a quote panel">
+
+    <!-- Bangkok hero image -->
+    <div class="sidebar-hero">
+      <img
+        src="https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&fit=crop&w=800&h=520&q=88"
+        alt="Golden sunset over Wat Arun temple on the Chao Phraya river, Bangkok"
+        class="sidebar-hero-img"
+        loading="eager"
+      >
+      <div class="sidebar-hero-overlay">
+        <span class="hero-location-pill">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          Bangkok, Thailand
+        </span>
+      </div>
+    </div>
+
+    <!-- Sidebar content body -->
+    <div class="sidebar-body">
+
+      <!-- Social proof / trust bar -->
+      <div class="trust-row">
+        <span class="stars" aria-label="4.8 out of 5 stars">★★★★★</span>
+        <span class="trust-label"><strong>4.8</strong> / 5 &nbsp;·&nbsp; 12,400+ traveller reviews</span>
+      </div>
+
+      <!-- Headline copy -->
+      <div class="sidebar-copy">
+        <span class="sidebar-eyebrow">🛡&ensp;Ehroo Travel Security</span>
+        <h2 class="sidebar-headline">Secure your<br>Thailand trip</h2>
+        <p class="sidebar-sub">
+          Comprehensive cover with cashless claims, 24/7 emergency support, and plans that activate the moment you buy.
+        </p>
+      </div>
+
+      <!-- Value propositions -->
+      <ul class="sidebar-props" aria-label="Key benefits">
+        <li id="prop-activation">
+          <span class="prop-check" aria-hidden="true">✓</span>
+          <span><strong>Instant activation</strong> — coverage starts immediately on purchase</span>
+        </li>
+        <li id="prop-cashless">
+          <span class="prop-check" aria-hidden="true">✓</span>
+          <span><strong>Cashless billing</strong> — we deal with hospitals directly, you don't pay upfront</span>
+        </li>
+        <li id="prop-helpline">
+          <span class="prop-check" aria-hidden="true">✓</span>
+          <span><strong>24/7 helpline</strong> — English-speaking emergency coordinators, always reachable</span>
+        </li>
+      </ul>
+
+      <!-- Primary CTA button -->
+      <a href="#" class="cta-btn" id="quote-cta" role="button">
+        Get a free quote
+        <svg class="cta-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 10h12M11 5l5 5-5 5"/>
+        </svg>
+      </a>
+
+      <!-- Micro-reassurance line -->
+      <p class="micro-reassure">⚡ 60 seconds to complete &nbsp;·&nbsp; No spam &nbsp;·&nbsp; Cancel anytime</p>
+
+    </div><!-- /sidebar-body -->
+
+  </aside><!-- /panel-right -->
+
+</div><!-- /layout -->
+
+<script src="script.js"></script>
+</body>
+</html>
